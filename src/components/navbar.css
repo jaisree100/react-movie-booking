@@ -1,0 +1,85 @@
+.navbar {
+  padding: 15px;
+  background-color: transparent;
+  display: flex;
+  gap:0 30px;
+  align-items: center;
+  justify-content: center;
+}
+.nav-link {
+  color: #3b3b3b;
+  text-decoration: none;
+  font-weight: bold;
+  background-color: transparent;
+}
+.nav-link:hover {
+  color: #ffcc00;
+} 
+.app-logo {
+  width: auto;
+  height: 44px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.drop-icon {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  object-fit: contain;
+}
+.navbar img {
+  cursor: pointer;
+}
+.cart{
+  margin-left: auto;
+  cursor: pointer;
+  text-decoration: none;
+}
+.dropdown{
+  position: relative;
+  display: inline-block;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  min-width: 80px;
+  border: 1px solid #434343;
+  z-index: 9999;
+  right: 0;
+  top: 100%;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.dropdown-content div {
+  padding: 10px;
+  cursor: pointer;
+}
+.dropdown-content div:hover {
+  background-color: #dfdcdc;
+  color: black;
+}
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.appwrapper.dark-theme .nav-link{
+  color: white;
+}
+.appwrapper.dark-theme .dropdown-content{
+  border: 1px solid #fbfbfb
+}
+.appwrapper.dark-theme .dropdown-content div:hover{
+  background-color: #313030;
+  color: white;
+}
+.appwrapper.dark-theme .modal-backdrop{
+  background: rgba(0, 0, 0, 0.85);
+}

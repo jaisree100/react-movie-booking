@@ -44,3 +44,43 @@ function App() {
 }
 
 export default App;
+import './App.css';
+import Products from './data/products.json';
+import ProductCard from './components/component.jsx';
+import Navbar from './components/navbar.jsx';
+import Footer from './components/footer.jsx';
+import { useState } from 'react';
+function App(){
+  const[selectedCategory,onselectedCategory]=useState("All");
+  const[searchQuery,setSearchQuery]=useState("");
+  const[darkMode,setDarkMode]=useState(false);
+  const toggleTheme=()=>{setDarkMode(prev=>!prev)}
+  const filteredProducts = Products.filter(product =>{
+    const matchCategory= selectedCategory==="All"|| product.category === selectedCategory;
+    const matchSearch= product.name.toLowerCase().includes(searchQuery.toLowerCase())||
+                       product.category.toLowerCase().includes(searchQuery.toLowerCase())||
+                       product.description.toLowerCase().includes(searchQuery.toLowerCase());
+    return matchCategory && matchSearch;
+  });
+  return(
+    <div className={`appwrapper ${darkMode ? 'dark-theme' : ''}`}>
+    <div>
+      <Navbar 
+      selectedCategory={selectedCategory}
+      onselectedCategory={onselectedCategory}
+      searchQuery={searchQuery}
+      onSearchChange={setSearchQuery}
+      darkMode={darkMode}
+      toggleTheme={toggleTheme}
+      />
+    </div>
+    <div className="App-container">
+      {filteredProducts.map(product => <ProductCard key={product._id} product={product} />)}
+    </div>
+    <div>
+      <Footer/>
+    </div>
+    </div>
+  )
+}
+export default App

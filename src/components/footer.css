@@ -1,3 +1,15 @@
+<<<<<<< HEAD
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #f5f5f5;
+
+}
+.footer{
+    background-color: #5e5d5d;
+=======
 .footer {
   background-color: #252525;
   color: #fff;
@@ -68,4 +80,5 @@
   width: 85px;
   height: 55px;
   background: transparent;
+>>>>>>> 2f68336c546c0f69fcdaa3f78db477d2c19a6d3b
 }

@@ -1,3 +1,16 @@
+<<<<<<< HEAD
+import './footer.css';
+
+function Footer(){
+    return (
+        <div className='footer'>
+        <h4>cfvgbhnj</h4>
+        </div>
+    );
+}
+
+export default Footer;
+=======
 import './footer.css'; 
 import fbImg from '../assets/fb-img.png';
 import twImg from '../assets/twitter.png';
@@ -22,3 +35,4 @@ function Footer() {
 }
 
 export default Footer; 
+>>>>>>> 2f68336c546c0f69fcdaa3f78db477d2c19a6d3b
