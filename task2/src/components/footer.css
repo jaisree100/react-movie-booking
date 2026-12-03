@@ -1,0 +1,84 @@
+<<<<<<< HEAD
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #f5f5f5;
+
+}
+.footer{
+    background-color: #5e5d5d;
+=======
+.footer {
+  background-color: #252525;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: auto; 
+  font-family: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.foot-logo{
+  width: 85px;
+  height: 55px;
+  background: transparent;
+}
+.footer p {
+  margin: 0;
+  font-size: 14px; 
+  background-color: transparent;
+  color: #fff;
+  margin-top: 10px;
+}
+.footer-icons{
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  gap: 10px;
+}
+.footer-icons img {
+  background-color: transparent;
+  gap: 0;
+}
+.insta-logo{
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+.youtube-logo{
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+.fb-logo{
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+.twitter-logo{
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+}
+.appwrapper.dark-theme .footer {
+  background-color: #181818;
+  color: #ffffff;
+}
+.appwrapper.dark-theme .footer h1,
+.appwrapper.dark-theme .footer p,
+.appwrapper.dark-theme .footer-icons,
+.appwrapper.dark-theme .footer-icons img {
+  background-color: transparent;
+  color: #ffffff;
+}
+.appwrapper.dark-theme .foot-logo{
+  width: 85px;
+  height: 55px;
+  background: transparent;
+>>>>>>> 2f68336c546c0f69fcdaa3f78db477d2c19a6d3b
+}

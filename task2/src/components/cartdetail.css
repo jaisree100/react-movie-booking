@@ -1,0 +1,163 @@
+.cart-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 24px;
+}
+
+.ant-alert {
+  background-color: transparent;
+  border: none;
+}
+
+.cart-items-section {
+  flex: 1;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #ffffff !important;
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+  background-color: transparent !important;
+}
+
+.cart-header h2,
+.price-col-label,
+.title,
+.rat-lang,
+.price,
+.total-text,
+.amount {
+  background-color: transparent !important;
+}
+
+.movies-list {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 16px 0;
+  border-bottom: 1px solid #e0e0e0;
+  background-color: transparent !important;
+}
+
+.cart-lhs {
+  flex-shrink: 0;
+}
+
+.movies-img {
+  width: 160px;
+  height: 220px;
+  object-fit: contain;
+  display: block;
+}
+
+.cart-rhs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: transparent !important;
+}
+
+.item-price {
+  margin-left: auto;
+  font-size: 18px;
+  white-space: nowrap;
+  background-color: transparent !important;
+}
+
+.cart-summary-box {
+  width: 300px;
+  flex-shrink: 0;
+  background-color: #ffffff !important;
+  padding: 20px;
+  border-radius: 8px;
+  position: sticky;
+  top: 20px;
+}
+
+.cart-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: transparent !important;
+}
+
+.cart-actions span,
+.item-price strong {
+  background-color: transparent !important;
+}
+
+.cart-actions .action-btn {
+  background-color: transparent !important;
+  border-radius: 4px;
+  width: 15px;
+  border: 1px solid #888888;
+  cursor: pointer;
+  gap:15px;
+}
+
+.cart-actions .remove-btn,
+.appwrapper.dark-theme .cart-actions .remove-btn {
+  background-color: #e53935 !important;
+  color: #ffffff !important;
+  border: none;
+  border-radius: 6px;
+  margin-left: 20px;
+  padding: 3px 3px;
+  cursor: pointer;
+}
+
+.checkout-btn {
+  width: 100%;
+  margin-top: 14px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 20px;
+  background-color: #ffd814 !important;
+  color: #0f1111 !important;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+.appwrapper.dark-theme .cart-items-section,
+.appwrapper.dark-theme .cart-summary-box {
+  background-color: #1e1e1e !important;
+  color: #f5f5f5 !important;
+}
+
+.appwrapper.dark-theme .cart-header h2,
+.appwrapper.dark-theme .price-col-label,
+.appwrapper.dark-theme .item-price,
+.appwrapper.dark-theme .cart-rhs,
+.appwrapper.dark-theme .cart-actions,
+.appwrapper.dark-theme .title,
+.appwrapper.dark-theme .rat-lang,
+.appwrapper.dark-theme .price,
+.appwrapper.dark-theme .action-btn,
+.appwrapper.dark-theme .qty,
+.appwrapper.dark-theme .subtotal,
+.appwrapper.dark-theme .total-text,
+.appwrapper.dark-theme .amount {
+  color: #fbfafa;
+  background-color: transparent !important;
+}
+
+.appwrapper.dark-theme .cart-header,
+.appwrapper.dark-theme .movies-list {
+  border-bottom-color: #333333 !important;
+  background-color: transparent !important;
+}
+
+.appwrapper.dark-theme .ant-alert-title,
+.appwrapper.dark-theme .ant-alert-description,
+.appwrapper.dark-theme .ant-alert-info {
+  color: #f5f5f5 !important;
+}

@@ -1,0 +1,55 @@
+.card-container{
+    background-color: white;
+    border-radius: 0px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+.card-container img{
+    width: 220px;
+    height: 180px;
+    object-fit: contain;
+    margin-top: 25px;
+    margin-bottom: 13px;
+}
+.card-title {
+    font-size: 20px;
+    font-weight:500;
+    color: #222222;
+    margin-bottom: 10px;
+}
+
+.card-description {
+    font-size: 13px;
+    color: #747373;
+    text-align: center;
+    padding: 0 20px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.card-price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #111111;
+    margin-bottom: 25px;
+}
+
+.card-btn {
+    width: 100%;
+    background-color: #e53935;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    padding: 15px 0;
+    cursor: pointer;
+    text-align: center;
+}
+
+.card-btn:hover {
+    opacity: 0.85;
+}

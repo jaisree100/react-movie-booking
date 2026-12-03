@@ -1,0 +1,110 @@
+.login-popup-card {
+  position: relative;
+  background:transparent;
+  background-blend-mode: overlay;
+  color: #111111;
+  padding: 24px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+.close-btn{
+    margin-left: 100%;
+    background: transparent;
+    margin-bottom: 20px;
+    border: none;
+    cursor: pointer;
+}
+.email-btn{
+    background: transparent;
+    border: 1px solid #686868;
+    cursor: pointer;
+    width: 100%;
+    padding: 10px;
+    margin-top: 30px !important;
+    margin-bottom: 60px;
+}
+.email-btn:hover{
+    background: #686868;
+    color: #ffffff;
+}
+.back-btn{
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+    margin-bottom: 10px;
+}
+.form input{
+    background: transparent;
+    border: 1px solid #686868;
+    width: 100%;
+    padding: 6px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.form button{
+    background: transparent;
+    border: 1px solid #686868;
+    cursor: pointer;
+    width: 100%;
+    padding: 6px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.form button:hover{
+    background: #686868;
+    color: #ffffff;
+}
+.form label{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.phn-num{
+    background: transparent;
+    border: 1px solid #686868;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 20px !important;
+    margin-bottom: 10px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.phn-num input{
+    background: transparent;
+    border: none;
+    width: 80%;
+}
+.appwrapper.dark-theme .login-popup-card {
+  background: #1e1e1e;
+  color: #ffffff;
+}
+.appwrapper.dark-theme .close-btn {
+  color: #ffffff;
+}
+.appwrapper.dark-theme .email-btn {
+  border-color: #ffffff;
+  background-color: transparent;
+  color: #ffffff;
+}
+.appwrapper.dark-theme .phn-num {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+.appwrapper.dark-theme .phn-num input {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+.appwrapper.dark-theme .form input {
+  background: #1e1e1e;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+.appwrapper.dark-theme .form button {
+  background: #1e1e1e;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+.appwrapper.dark-theme .form button:hover {
+  background: #333333;
+}
