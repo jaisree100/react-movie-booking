@@ -33,7 +33,7 @@ function Navbar({toggleTheme,darkMode,user, onLogout,onLoginSuccess }) {
   return (
     <>
     <nav className="navbar">
-      <img src={appLogo} alt='LOGO' className='app-logo'/>
+      <img src={appLogo} alt='LOGO' className='app-logo' title='CINESPOT'/>
       <h3 title='Location'>📍{locationName}</h3>
       <Link to="/" className="nav-link" title='Home'><h3>Home</h3></Link>
       <Link to="/details" className="nav-link" title='Movies'><h3>Movies</h3></Link>

@@ -1,110 +1,291 @@
+/* Backdrop & Modal Card */
+.login-backdrop {
+  position: fixed;
+  inset: 0;
+  background: transparent;
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 1000;
+}
+
 .login-popup-card {
   position: relative;
-  background:transparent;
-  background-blend-mode: overlay;
   color: #111111;
-  padding: 24px;
-  border-radius: 10px;
+  padding: 28px 24px 24px;
+  border-radius: 14px;
   width: 100%;
-  max-width: 400px;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  max-width: 380px;
+  box-sizing: border-box;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
 }
-.close-btn{
-    margin-left: 100%;
-    background: transparent;
-    margin-bottom: 20px;
-    border: none;
-    cursor: pointer;
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
-.email-btn{
-    background: transparent;
-    border: 1px solid #686868;
-    cursor: pointer;
-    width: 100%;
-    padding: 10px;
-    margin-top: 30px !important;
-    margin-bottom: 60px;
+
+.close-btn:hover {
+  background: rgba(128, 128, 128, 0.15);
 }
-.email-btn:hover{
-    background: #686868;
-    color: #ffffff;
+
+/* Header */
+.login-header {
+  text-align: center;
+  margin-bottom: 20px;
 }
-.back-btn{
-    background: transparent;
-    border: none;
-    cursor: pointer;
-    padding: 6px;
-    margin-bottom: 10px;
+
+.signin-logo {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 8px;
 }
-.form input{
-    background: transparent;
-    border: 1px solid #686868;
-    width: 100%;
-    padding: 6px;
-    margin-top: 10px;
-    margin-bottom: 10px;
+
+.welcome-text {
+  margin: 0 0 4px;
+  font-size: 1.25rem;
+  font-weight: 700;
 }
-.form button{
-    background: transparent;
-    border: 1px solid #686868;
-    cursor: pointer;
-    width: 100%;
-    padding: 6px;
-    margin-top: 10px;
-    margin-bottom: 10px;
+
+.msg-text {
+  margin: 0;
+  font-size: 0.875rem;
+  opacity: 0.75;
 }
-.form button:hover{
-    background: #686868;
-    color: #ffffff;
+
+/* Main Step Stack */
+.login-main-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
 }
-.form label{
-    margin-top: 10px;
-    margin-bottom: 10px;
+
+.google-btn-wrap {
+  display: flex;
+  justify-content: center;
+  width: 100%;
 }
-.phn-num{
-    background: transparent;
-    border: 1px solid #686868;
-    cursor: pointer;
-    width: 100%;
-    margin-top: 20px !important;
-    margin-bottom: 10px;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #777777;
 }
-.phn-num input{
-    background: transparent;
-    border: none;
-    width: 80%;
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.3);
 }
-.appwrapper.dark-theme .login-popup-card {
-  background: #1e1e1e;
+
+.alt-text {
+  padding: 0 10px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.email-btn {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #444444;
+  background: #111111;
   color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.15s ease, background-color 0.15s ease;
 }
+
+.email-btn:hover {
+  opacity: 0.9;
+}
+
+/* Phone Number Input Row */
+.phn-num {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #888888;
+  border-radius: 8px;
+  padding: 0 10px;
+  background: transparent;
+}
+
+.phn-num:focus-within {
+  border-color: #111111;
+}
+
+.number {
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding-right: 8px;
+  border-right: 1px solid rgba(128, 128, 128, 0.4);
+  user-select: none;
+}
+
+.phn-field {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: inherit;
+  padding: 10px 8px;
+  font-size: 0.92rem;
+}
+
+/* Error Message */
+.login-error {
+  color: #d93025;
+  font-size: 0.84rem;
+  margin: 4px 0 0;
+}
+
+/* Email Step & Form */
+.back-btn {
+  background: transparent;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  padding: 4px 0;
+  margin-bottom: 12px;
+  font-size: 0.88rem;
+  opacity: 0.85;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+  opacity: 1;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.email-label,
+.form label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+
+.email-field,
+.password-field {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 11px;
+  border-radius: 8px;
+  border: 1px solid #888888;
+  background: transparent;
+  color: inherit;
+  font-size: 0.92rem;
+  outline: none;
+}
+
+.email-field:focus,
+.password-field:focus {
+  border-color: #111111;
+}
+
+.form-meta {
+  display: flex;
+  justify-content: flex-end;
+  margin: 8px 0 12px;
+}
+
+.forget-pass {
+  font-size: 0.82rem;
+  color: inherit;
+  opacity: 0.8;
+  text-decoration: none;
+}
+
+.forget-pass:hover {
+  text-decoration: underline;
+  opacity: 1;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #444444;
+  background: #111111 !important;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 4px;
+  transition: opacity 0.15s ease;
+}
+
+.submit-btn:hover {
+  opacity: 0.9;
+}
+
+/* Dark Theme Overrides */
+.login-popup-card.dark,
+.appwrapper.dark-theme .login-popup-card {
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.login-popup-card.dark .close-btn,
 .appwrapper.dark-theme .close-btn {
   color: #ffffff;
 }
-.appwrapper.dark-theme .email-btn {
-  border-color: #ffffff;
-  background-color: transparent;
-  color: #ffffff;
-}
-.appwrapper.dark-theme .phn-num {
-  border-color: #ffffff;
-  color: #ffffff;
-}
-.appwrapper.dark-theme .phn-num input {
-  border-color: #ffffff;
-  color: #ffffff;
-}
-.appwrapper.dark-theme .form input {
-  background: #1e1e1e;
-  color: #ffffff;
+
+.login-popup-card.dark .email-btn,
+.login-popup-card.dark .submit-btn,
+.appwrapper.dark-theme .email-btn,
+.appwrapper.dark-theme .submit-btn {
+  background: #ffffff;
+  color: #111111;
   border-color: #ffffff;
 }
-.appwrapper.dark-theme .form button {
-  background: #1e1e1e;
+
+.login-popup-card.dark .phn-num,
+.login-popup-card.dark .email-field,
+.login-popup-card.dark .password-field,
+.appwrapper.dark-theme .phn-num,
+.appwrapper.dark-theme .email-field,
+.appwrapper.dark-theme .password-field {
+  border-color: rgba(255, 255, 255, 0.45);
   color: #ffffff;
+}
+
+.login-popup-card.dark .phn-num:focus-within,
+.login-popup-card.dark .email-field:focus,
+.login-popup-card.dark .password-field:focus,
+.appwrapper.dark-theme .phn-num:focus-within,
+.appwrapper.dark-theme .email-field:focus,
+.appwrapper.dark-theme .password-field:focus {
   border-color: #ffffff;
 }
-.appwrapper.dark-theme .form button:hover {
-  background: #333333;
+
+.login-popup-card.dark .login-error,
+.appwrapper.dark-theme .login-error {
+  color: #ff6b6b;
 }
